@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Models & training artifacts
+models/checkpoints/
+models/logs/
+models/final/*.zip
+models/final/*.onnx
+
+# Data (regenerate with export_venues.py)
+data/venues.json
+
+# Pytest
+.pytest_cache/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
